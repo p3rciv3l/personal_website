@@ -240,6 +240,16 @@ a:hover {
     text-decoration: none;
 }
 
+.gold-highlight {
+    background-color: gold;
+}
+
+@media (prefers-color-scheme: dark) {
+    .gold-highlight {
+        color: var(--color-bg-dark);
+    }
+}
+
 /* Media styling */
 iframe, img {
     margin: 0.625rem 0;
